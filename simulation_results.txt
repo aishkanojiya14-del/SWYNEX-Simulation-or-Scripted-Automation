@@ -1,0 +1,44 @@
+\n--- PKG-001: NORTH ---
+State: PACKAGE_DETECTED -> CHECK_SAFETY
+State: READ_LABEL -> SELECT_BIN
+State: SORTING | conveyor=ON | gate=NORTH_BIN
+State: VERIFY | conveyor=OFF | gate=CLOSED
+Completed: PKG-001 routed to NORTH_BIN
+\n--- PKG-002: SOUTH ---
+State: PACKAGE_DETECTED -> CHECK_SAFETY
+State: READ_LABEL -> SELECT_BIN
+State: SORTING | conveyor=ON | gate=SOUTH_BIN
+State: VERIFY | conveyor=OFF | gate=CLOSED
+Completed: PKG-002 routed to SOUTH_BIN
+\n--- PKG-003: EAST ---
+State: PACKAGE_DETECTED -> CHECK_SAFETY
+State: READ_LABEL -> SELECT_BIN
+State: SORTING | conveyor=ON | gate=EAST_BIN
+State: VERIFY | conveyor=OFF | gate=CLOSED
+Completed: PKG-003 routed to EAST_BIN
+\n--- PKG-004: UNKNOWN ---
+State: PACKAGE_DETECTED -> CHECK_SAFETY
+State: READ_LABEL -> SELECT_BIN
+State: SORTING | conveyor=ON | gate=REJECT_BIN
+State: VERIFY | conveyor=OFF | gate=CLOSED
+Completed: PKG-004 routed to REJECT_BIN
+\n--- PKG-005: NORTH ---
+SAFE STOP: conveyor=OFF, gate=CLOSED, alarm=ON
+Operator reset accepted; system returned to IDLE
+\nSIMULATION SUMMARY
+PKG-001 | NORTH | NORTH_BIN
+PKG-002 | SOUTH | SOUTH_BIN
+PKG-003 | EAST | EAST_BIN
+PKG-004 | UNKNOWN | REJECT_BIN
+PKG-005 | NORTH | STOPPED
+Final outputs: conveyor=OFF | gate=CLOSED
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
